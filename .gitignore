@@ -1,0 +1,28 @@
+# Node / Expo
+node_modules/
+.expo/
+npm-debug.*
+
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+*.apk
+*.aab
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
