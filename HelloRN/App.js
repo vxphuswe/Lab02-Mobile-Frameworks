@@ -30,7 +30,7 @@ export default function App() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Hello World – React Native</Text>
+      <Text style={styles.title}>Hello World – React Native 2026</Text>
       <Text style={styles.name}>{STUDENT_NAME}</Text>
       <Text style={styles.id}>MSSV: {STUDENT_ID}</Text>
 
